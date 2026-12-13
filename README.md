@@ -23,6 +23,7 @@ Python 3.9 이상 환경에서 아래 명령어로 필요한 패키지를 설치
 pip install -r requirements.txt
 ```
 
+---
 ## 참고 문헌
 Hugging Face Transformers Documentation: https://huggingface.co/docs/transformers/index
 Hugging Face Summarization Pipeline API: https://huggingface.co/docs/transformers/main_classes/pipelines#transformers.SummarizationPipeline
